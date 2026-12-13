@@ -4,10 +4,10 @@ package main
 
 // What this file was made from.
 const (
-	genEngine       = "aws-emulator@1.0.1217"
-	genEngineCommit = "52a5b51fd7465f412760" + "9162d30f66f3dd065839" // a commit id, written in two halves so no secret scanner reads it as a token
-	genTableSHA     = "e5695f621b9d71345db4e25f1cc4ac8000e671daa6ae1c51e208a7f7cbc29bd8"
-	genModelsSHA    = "5d8af87cec85beaa526b9b1695951a43c63641a8e56ac74fa9a92c8ac68b2962"
+	genEngine       = "aws-emulator@1.0.1222"
+	genEngineCommit = "10e310aa5ba454e41771" + "a7a6d063abbe7e1567f6" // a commit id, written in two halves so no secret scanner reads it as a token
+	genTableSHA     = "6c613bf52835c51d6720c8ea180373a5f1f45f8f639ad991479be07a88728fa9"
+	genModelsSHA    = "7c43020dc8882a8c78a65d93a8e4a37dadd6b6e0999c7a30db85cb1d1898e361"
 )
 
 // Wire protocol bits of a service.

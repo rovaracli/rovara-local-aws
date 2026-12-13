@@ -33,10 +33,10 @@ import (
 )
 
 const (
-	pinTableSHA  = "e5695f621b9d71345db4e25f1cc4ac8000e671daa6ae1c51e208a7f7cbc29bd8"
-	pinModelsSHA = "5d8af87cec85beaa526b9b1695951a43c63641a8e56ac74fa9a92c8ac68b2962"
-	pinEngine    = "aws-emulator@1.0.1217"
-	pinCommit    = "52a5b51fd7465f4127609162d30f66f3dd065839"
+	pinTableSHA  = "6c613bf52835c51d6720c8ea180373a5f1f45f8f639ad991479be07a88728fa9"
+	pinModelsSHA = "7c43020dc8882a8c78a65d93a8e4a37dadd6b6e0999c7a30db85cb1d1898e361"
+	pinEngine    = "aws-emulator@1.0.1222"
+	pinCommit    = "10e310aa5ba454e41771a7a6d063abbe7e1567f6"
 )
 
 type tableFile struct {
