@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Differential test of planned mode for EVERY service of the engine's table (436), against the real AWS Emulator.
+"""Differential test of planned mode for EVERY service of the engine's table (457), against the real AWS Emulator.
 
 The property: the front never forwards a request the engine would execute as a service the plan does not name.
 

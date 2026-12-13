@@ -64,7 +64,7 @@ seed. Everything below is about which AWS services it serves.
 
 ### Planned services (`ROVARA_AWS_PLANNED_SERVICES`)
 
-The run's plan names the AWS services it may use, as a comma separated list of **keys of the engine's service table** (436 services;
+The run's plan names the AWS services it may use, as a comma separated list of **keys of the engine's service table** (457 services;
 the keys are those of `packages/contracts/src/generated/aws-emulator-services.json` in Rovara Code). An older spelling is read as its
 key (`secretsmanager` is `secrets-manager`, `events` is `eventbridge`, `cognito-idp` is `cognito-identity-provider`, `states` is `sfn`,
 `logs` is `cloudwatch-logs`), the same way Rovara Code reads it. An unknown key refuses start and names the key.

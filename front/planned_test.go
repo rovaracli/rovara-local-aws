@@ -307,8 +307,8 @@ func TestPlannedRefusalsAreNotForwarded(t *testing.T) {
 		keys = append(keys, k)
 	}
 	sort.Strings(keys)
-	if len(keys) != 436 {
-		t.Errorf("the table has %d services, want 436 (%s)", len(keys), fmt.Sprint(genEngine))
+	if len(keys) != 457 {
+		t.Errorf("the table has %d services, want 457 (%s)", len(keys), fmt.Sprint(genEngine))
 	}
 }
 

@@ -16,7 +16,7 @@ its own engine for the direct side. Exit 0 when no request fails.
     route_differential.py --all-services --front-bin <rovara-aws-front> --engine-bin <aws-emulator> --table <services.json> \\
         --models <engine checkout>/services --not-impl <not-implemented.json>
 
-The second form is the planned-mode test for EVERY service of the table (436): see all_services_differential.py, which it runs. It starts
+The second form is the planned-mode test for EVERY service of the table (457): see all_services_differential.py, which it runs. It starts
 its own fronts (three plans) and asserts that no request is forwarded for a service the plan does not name."""
 import argparse
 import http.client
